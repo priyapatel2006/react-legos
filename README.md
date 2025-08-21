@@ -3,8 +3,7 @@
 A minimal React + TypeScript component library (InputField, DataTable) built with Vite and Storybook.
 
 ### Live
-- **App**: [https://your-react-app-url](https://your-react-app-url)
-- **Storybook**: [https://your-storybook-url](https://your-storybook-url)
+- **Storybook**: [https://react-legos.vercel.app](https://react-legos.vercel.app)
 
 ### Quick start
 ```bash
